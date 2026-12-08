@@ -46,8 +46,16 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -A -- data index.html podcasts.html sitemap.xml feed.xml \
-            search-index.json assets all lengths practices teachers podcasts listen
+          # Stage only generated paths that exist now or are still tracked:
+          # a missing pathspec makes `git add` fail (e.g. listen/ is empty).
+          paths=()
+          for p in data index.html podcasts.html sitemap.xml feed.xml \
+                   search-index.json assets page about listen; do
+            if [ -e "$p" ] || git ls-files --error-unmatch -- "$p" >/dev/null 2>&1; then
+              paths+=("$p")
+            fi
+          done
+          git add -A -- "${paths[@]}"
           if git diff --staged --quiet; then
             echo "No changes to publish."
           else
