@@ -1,5 +1,5 @@
 {
- "count": 1346,
+ "count": 1365,
  "feeds": {
   "ajahn-brahm": {
    "description": "Dhamma teachings from the tradition of Ajahn Brahm and the Western Australian Buddhist Sangha for those looking for something deeper.",
@@ -475,6 +475,419 @@
   }
  },
  "meditations": [
+  {
+   "audio_bytes": 1698,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26851/20261211-gil_fronsdal-imc-guided_meditation_gateless_gate_to_now.mp3",
+   "date": "2026-12-11",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.11 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1698,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "44fd457712386813",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-gateless-gate-to-now-44fd45",
+   "source_url": "https://www.audiodharma.org/talks/26851",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Gateless Gate to Now",
+   "title_raw": "Guided Meditation: Gateless Gate to Now"
+  },
+  {
+   "audio_bytes": 164142832,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/ds6vuu9j3kdb8wpd/2026_July_20_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm9p7d9.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 20 : Guided Loving Kindness Meditation – 25th July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 6831,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "e9dc18c71b06f2b5",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration",
+    "loving-kindness"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-2020-e9dc18",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-2020-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (20/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (20/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 162015629,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/59zggfdfc3xsh9f2/2026_July_19_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahmbs8cy.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 19 : Talk – 25th July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 6743,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "dc49c198e77128a2",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1920-dc49c1",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1920-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (19/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (19/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 98867848,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/mz5f88uw2enh4gdd/2026_July_13_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm7q2zk.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 13 : TALK – 22nd July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 4112,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "d999903205382283",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1320-d99990",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1320-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (13/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (13/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 92834816,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/f6z25cj6bfckwbv2/2026_July_15_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahmaj09f.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 15 : – Talk – 23rd July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 3860,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "c90eb726f8cbb2c8",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1520-c90eb7",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1520-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (15/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (15/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 102120406,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/ybcqn43xhtrked7y/2026_July_18_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahmamedb.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 18 : Talk – 25th July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 4247,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "c6fc152febe9b265",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1820-c6fc15",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1820-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (18/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (18/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 90378470,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/prfryt7ydrwwzzea/2026_July_12_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm7tnkc.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 12 : – Talk - 22nd July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 3758,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "b45e6775e7113edd",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1220-b45e67",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1220-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (12/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (12/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 1816,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26839/20261210-gil_fronsdal-imc-guided_meditation_not_always_so.mp3",
+   "date": "2026-12-10",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.10 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1816,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "5db16071971d4334",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-not-always-so-5db160",
+   "source_url": "https://www.audiodharma.org/talks/26839",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Not Always So",
+   "title_raw": "Guided Meditation: Not Always So"
+  },
+  {
+   "audio_bytes": 94630369,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/43xxbffqvrr4cqt2/2026_July_14_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm8h18n.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 14 : - TALK – 23rd July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 3935,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "5b5abb960819ae21",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1420-5b5abb",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1420-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (14/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (14/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 143223766,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/kq3n6gf76r5vrhg7/2026_July_16_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahma86qa.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 16 : – TALK – 23rd July 2026 . See the full retreat on here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 5960,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "57780cc87ec6ac6d",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1620-57780c",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1620-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (16/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (16/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 92762091,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/g7bcr9drxdspeu9n/2026_July_17_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm9alwh.mp3",
+   "date": "2026-12-10",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 17 : – Talk – 24th July 2026 . See the full retreat on bswa.org here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 3857,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "355fa8d93ef05683",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1720-355fa8",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1720-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (17/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (17/20)| Ajahn Brahm"
+  },
+  {
+   "audio_bytes": 1933,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26831/20261209-gil_fronsdal-imc-guided_meditaiton_obvous_and_no_problem.mp3",
+   "date": "2026-12-09",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.09 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1933,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "8abf160eee87b84f",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditaiton-obvious-and-no-problem-8abf16",
+   "source_url": "https://www.audiodharma.org/talks/26831",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditaiton: Obvious and No Problem",
+   "title_raw": "Guided Meditaiton: Obvious and No Problem"
+  },
+  {
+   "audio_bytes": 1803,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26828/20261208-gil_fronsdal-imc-guided_meditation_peaceful_doing.mp3",
+   "date": "2026-12-08",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.08 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1803,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "e8591b458ab9dd6d",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-peaceful-doing-e8591b",
+   "source_url": "https://www.audiodharma.org/talks/26828",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Peaceful Doing",
+   "title_raw": "Guided Meditation: Peaceful Doing"
+  },
+  {
+   "audio_bytes": 115155090,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://mcdn.podbean.com/mf/web/83kqy33vmkjxwcsc/2026_July_11_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm8aujx.mp3",
+   "date": "2026-12-08",
+   "description": "9 day Meditation Retreat for BIF EF Group with Ajahn Brahm at Jhana Grove Retreat Centre in Serpentine, Western Australia, from 17th July to 26th July 2026. Track 11 : – Talk – 21st July 2026. See the full retreat on here. Support us on https://ko-fi.com/thebuddhistsocietyofwa BSWA teachings are available at Jhana Grove Retreat Centre in Serpentine, Western Australia, from: BSWA Teachings BSWA Podcast Channel BSWA DeeperDhamma Podbean Channel BSWA YouTube Copyright Buddhist Society of Western Australia www.bswa.org",
+   "duration": 4790,
+   "feed_name": "Ajahn Brahm Podcast",
+   "feed_slug": "ajahn-brahm",
+   "feed_website": "https://bswa.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "d3a1926fa42a4135",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0",
+    "id": "cc-by-nc-nd-3.0",
+    "name": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   },
+   "practices": [
+    "concentration"
+   ],
+   "slug": "ajahn-brahm-2026-july-9-day-meditation-retreat-for-bif-ef-group-1120-d3a192",
+   "source_url": "https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1120-ajahn-brahm/",
+   "teacher": "Ajahn Brahm",
+   "teacher_slug": "ajahn-brahm",
+   "title": "2026 July | 9 day Meditation Retreat for BIF EF Group (11/20)",
+   "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (11/20)| Ajahn Brahm"
+  },
   {
    "audio_bytes": 98191379,
    "audio_type": "audio/mpeg",
@@ -1364,6 +1777,34 @@
    "title_raw": "Mark Coleman: Monday Night Meditation"
   },
   {
+   "audio_bytes": 81716951,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100882/20261113-Daryl_Lynn_Ross-TNI-guided_meditation_on_body_image-100882.mp3?access_key=6pKK6Mq9FO&rss=",
+   "date": "2026-11-13",
+   "description": "",
+   "duration": 2040,
+   "feed_name": "True North Insight",
+   "feed_slug": "true-north-insight",
+   "feed_website": "https://www.truenorthinsight.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "d45041217ff13d8f",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "daryl-lynn-ross-guided-meditation-on-body-image-d45041",
+   "source_url": "https://dharmaseed.org/talks/100882/?access_key=6pKK6Mq9FO",
+   "teacher": "Daryl Lynn Ross",
+   "teacher_slug": "daryl-lynn-ross",
+   "title": "Guided meditation on body image",
+   "title_raw": "Daryl Lynn Ross: Guided meditation on body image"
+  },
+  {
    "audio_bytes": 1842,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26614/20261113-gil_fronsdal-imc-guided_meditation_being_the_refuge.mp3",
@@ -1392,6 +1833,36 @@
    "title_raw": "Guided Meditation: Being the Refuge"
   },
   {
+   "audio_bytes": 108036000,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100883/20261113-Daryl_Lynn_Ross-TNI-guided_meditation_on_metta_two-100883.mp3?access_key=HQTmnhlUtK&rss=",
+   "date": "2026-11-13",
+   "description": "",
+   "duration": 2698,
+   "feed_name": "True North Insight",
+   "feed_slug": "true-north-insight",
+   "feed_website": "https://www.truenorthinsight.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "3d9e76fd6ef28f34",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "daryl-lynn-ross-guided-meditation-on-metta-two-3d9e76",
+   "source_url": "https://dharmaseed.org/talks/100883/?access_key=HQTmnhlUtK",
+   "teacher": "Daryl Lynn Ross",
+   "teacher_slug": "daryl-lynn-ross",
+   "title": "Guided meditation on metta two",
+   "title_raw": "Daryl Lynn Ross: Guided meditation on metta two"
+  },
+  {
    "audio_bytes": 1804,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26610/20261112-gil_fronsdal-imc-guided_meditatio_calm.mp3",
@@ -1418,6 +1889,36 @@
    "teacher_slug": "gil-fronsdal",
    "title": "Guided Meditation: Calm and Gathering",
    "title_raw": "Guided Meditation: Calm and Gathering"
+  },
+  {
+   "audio_bytes": 78172241,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100880/20261112-Daryl_Lynn_Ross-TNI-guided_meditation_on_metta-100880.mp3?access_key=lxAmBPEiTv&rss=",
+   "date": "2026-11-12",
+   "description": "",
+   "duration": 1952,
+   "feed_name": "True North Insight",
+   "feed_slug": "true-north-insight",
+   "feed_website": "https://www.truenorthinsight.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "000dd1ad3b7083a4",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "daryl-lynn-ross-guided-meditation-on-metta-000dd1",
+   "source_url": "https://dharmaseed.org/talks/100880/?access_key=lxAmBPEiTv",
+   "teacher": "Daryl Lynn Ross",
+   "teacher_slug": "daryl-lynn-ross",
+   "title": "Guided meditation on metta",
+   "title_raw": "Daryl Lynn Ross: Guided meditation on metta"
   },
   {
    "audio_bytes": 1871,
@@ -1848,6 +2349,36 @@
    "title_raw": "Guided Meditation: Body Free of Ideas"
   },
   {
+   "audio_bytes": 28601341,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100859/20261101-Mark_Nunberg-CGMC-mindfulness_of_breathing_week_13_the_trustworthy_pleasure_of_dispassion_part_1_meditation-100859.mp3?rss=",
+   "date": "2026-11-01",
+   "description": "",
+   "duration": 1785,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "bce56a6add5d2bc8",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "breath"
+   ],
+   "slug": "mark-nunberg-mindfulness-of-breathing-week-13-the-trustworthy-pleasure-bce56a",
+   "source_url": "https://dharmaseed.org/talks/100859/",
+   "teacher": "Mark Nunberg",
+   "teacher_slug": "mark-nunberg",
+   "title": "Mindfulness of Breathing - Week 13 - The Trustworthy Pleasure of Dispassion, Part 1 - Meditation",
+   "title_raw": "Mark Nunberg: Mindfulness of Breathing - Week 13 - The Trustworthy Pleasure of Dispassion, Part 1 - Meditation"
+  },
+  {
    "audio_bytes": 33920441,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100262/20261031-Ayya_Santussika-BCBS-safety_guided_meditation-100262.mp3?rss=",
@@ -1902,6 +2433,34 @@
    "teacher_slug": "gil-fronsdal",
    "title": "Guided Meditation: Calm Orientation",
    "title_raw": "Guided Meditation: Calm Orientation"
+  },
+  {
+   "audio_bytes": 14867595,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100857/20261030-Mark_Nunberg-CGMC-building_momentum_of_wisdom_and_awareness_meditation-100857.mp3?rss=",
+   "date": "2026-10-30",
+   "description": "",
+   "duration": 927,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-13",
+   "from_aggregator": false,
+   "id": "8be5698ca2661094",
+   "length_bucket": "15-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "mark-nunberg-building-momentum-of-wisdom-and-awareness-meditation-8be569",
+   "source_url": "https://dharmaseed.org/talks/100857/",
+   "teacher": "Mark Nunberg",
+   "teacher_slug": "mark-nunberg",
+   "title": "Building Momentum of Wisdom and Awareness - Meditation",
+   "title_raw": "Mark Nunberg: Building Momentum of Wisdom and Awareness - Meditation"
   },
   {
    "audio_bytes": 1853,
@@ -39310,6 +39869,6 @@
    "title_raw": "Ajahn Sucitto: Standing Meditation"
   }
  ],
- "updated": "2026-12-08T07:49:13Z",
+ "updated": "2026-12-13T03:17:10Z",
  "version": 1
 }
