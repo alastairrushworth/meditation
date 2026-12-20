@@ -1,5 +1,5 @@
 {
- "count": 1365,
+ "count": 1391,
  "feeds": {
   "ajahn-brahm": {
    "description": "Dhamma teachings from the tradition of Ajahn Brahm and the Western Australian Buddhist Sangha for those looking for something deeper.",
@@ -476,6 +476,174 @@
  },
  "meditations": [
   {
+   "audio_bytes": 1765,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26904/20261218-gil_fronsdal-imc-guided_meditation_the_mind_s_mind.mp3",
+   "date": "2026-12-18",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.18 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1765,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "93f701487d2cc70b",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-the-minds-mind-93f701",
+   "source_url": "https://www.audiodharma.org/talks/26904",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: The Mind's Mind",
+   "title_raw": "Guided Meditation: The Mind's Mind"
+  },
+  {
+   "audio_bytes": 1839,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26899/20261217-gil_fronsdal-imc-guided_meditation_valuing_the_mind.mp3",
+   "date": "2026-12-17",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.17 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1839,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "72f8ad0e7da09766",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-valuing-the-mind-72f8ad",
+   "source_url": "https://www.audiodharma.org/talks/26899",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Valuing the Mind",
+   "title_raw": "Guided Meditation: Valuing the Mind"
+  },
+  {
+   "audio_bytes": 1714,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26897/20261216-matthew_brensilver-imc-guided_meditation_restricting_and_enriching_information.mp3",
+   "date": "2026-12-17",
+   "description": "This talk was given by Matthew Brensilver on 2026.12.16 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1714,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "26eab1a9e31fd720",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "matthew-brensilver-guided-meditation-restricting-and-enriching-informa-26eab1",
+   "source_url": "https://www.audiodharma.org/talks/26897",
+   "teacher": "Matthew Brensilver",
+   "teacher_slug": "matthew-brensilver",
+   "title": "Guided Meditation: Restricting and Enriching Information",
+   "title_raw": "Guided Meditation: Restricting and Enriching Information"
+  },
+  {
+   "audio_bytes": 1910,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26891/20261216-gil_fronsdal-imc-guided_meditation_resting_in_wide_awareness.mp3",
+   "date": "2026-12-16",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.16 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1910,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "9c457776a5521df5",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-resting-in-wide-awareness-9c4577",
+   "source_url": "https://www.audiodharma.org/talks/26891",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Resting in Wide Awareness",
+   "title_raw": "Guided Meditation: Resting in Wide Awareness"
+  },
+  {
+   "audio_bytes": 1779,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26882/20261215-gil_fronsdal-imc-guided_meditation_resting_the_mind.mp3",
+   "date": "2026-12-15",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.15 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1779,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "45f06da7899404c7",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-resting-the-mind-45f06d",
+   "source_url": "https://www.audiodharma.org/talks/26882",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Resting the Mind",
+   "title_raw": "Guided Meditation: Resting the Mind"
+  },
+  {
+   "audio_bytes": 1803,
+   "audio_type": "audio/mp3",
+   "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26872/20261214-gil_fronsdal-imc-guided_meditation_calm_mind.mp3",
+   "date": "2026-12-14",
+   "description": "This talk was given by Gil Fronsdal on 2026.12.14 at the Insight Meditation Center in Redwood City, CA.",
+   "duration": 1803,
+   "feed_name": "AudioDharma",
+   "feed_slug": "audiodharma",
+   "feed_website": "https://www.audiodharma.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "809240cd30027a13",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gil-fronsdal-guided-meditation-calm-mind-809240",
+   "source_url": "https://www.audiodharma.org/talks/26872",
+   "teacher": "Gil Fronsdal",
+   "teacher_slug": "gil-fronsdal",
+   "title": "Guided Meditation: Calm Mind",
+   "title_raw": "Guided Meditation: Calm Mind"
+  },
+  {
    "audio_bytes": 1698,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26851/20261211-gil_fronsdal-imc-guided_meditation_gateless_gate_to_now.mp3",
@@ -859,6 +1027,36 @@
    "title_raw": "Guided Meditation: Peaceful Doing"
   },
   {
+   "audio_bytes": 72078725,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100921/20261208-Matthew_Brensilver-SR-guided_meditation_breath_sound_and_the_urgency_of_feeling_retreat_at_spirit_rock-100921.mp3?rss=",
+   "date": "2026-12-08",
+   "description": "",
+   "duration": 3000,
+   "feed_name": "Spirit Rock Meditation Center",
+   "feed_slug": "spirit-rock",
+   "feed_website": "https://www.spiritrock.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "e4382b4e0ffa85b3",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "breath"
+   ],
+   "slug": "matthew-brensilver-guided-meditation-breath-sound-and-the-urgency-of-f-e4382b",
+   "source_url": "https://dharmaseed.org/talks/100921/",
+   "teacher": "Matthew Brensilver",
+   "teacher_slug": "matthew-brensilver",
+   "title": "Guided Meditation: Breath, Sound and the Urgency of Feeling (Retreat at Spirit Rock)",
+   "title_raw": "Matthew Brensilver: Guided Meditation: Breath, Sound and the Urgency of Feeling (Retreat at Spirit Rock)"
+  },
+  {
    "audio_bytes": 115155090,
    "audio_type": "audio/mpeg",
    "audio_url": "https://mcdn.podbean.com/mf/web/83kqy33vmkjxwcsc/2026_July_11_20_9_day_Meditation_Retreat_for_BIF_EF_Group_Ajahn_Brahm8aujx.mp3",
@@ -1037,6 +1235,36 @@
    "title_raw": "Guided Meditation: Simplicity"
   },
   {
+   "audio_bytes": 21100919,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100917/20261207-Matthew_Brensilver-SR-guided_meditation_orienting_towards_metta_w_q_a_retreat_at_spirit_rock-100917.mp3?rss=",
+   "date": "2026-12-07",
+   "description": "",
+   "duration": 2634,
+   "feed_name": "Spirit Rock Meditation Center",
+   "feed_slug": "spirit-rock",
+   "feed_website": "https://www.spiritrock.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "1d70c5db9211554d",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "matthew-brensilver-guided-meditation-orienting-towards-metta-w-q-a-ret-1d70c5",
+   "source_url": "https://dharmaseed.org/talks/100917/",
+   "teacher": "Matthew Brensilver",
+   "teacher_slug": "matthew-brensilver",
+   "title": "Guided Meditation: Orienting towards Metta w/ Q & A (Retreat at Spirit Rock)",
+   "title_raw": "Matthew Brensilver: Guided Meditation: Orienting towards Metta w/ Q & A (Retreat at Spirit Rock)"
+  },
+  {
    "audio_bytes": 18893623,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100828/20261205-Kim_Allen-Uncontrived-2_into_the_dark_into_the_light_guided_meditation_1_interiority-100828.mp3?rss=",
@@ -1065,6 +1293,36 @@
    "title_raw": "Kim Allen: 2. Into the Dark, Into the Light: Guided Meditation  1 – Interiority"
   },
   {
+   "audio_bytes": 10579882,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100799/20261205-Caroline_Jones-IMSFR-guided_body_scan_meditation-100799.mp3?rss=",
+   "date": "2026-12-05",
+   "description": "",
+   "duration": 1320,
+   "feed_name": "Insight Meditation Society - Forest Refuge",
+   "feed_slug": "ims-forest-refuge",
+   "feed_website": "https://www.dharma.org/forest-refuge/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "efb285b026e41c76",
+   "length_bucket": "20-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "body-scan"
+   ],
+   "slug": "caroline-jones-guided-body-scan-meditation-efb285",
+   "source_url": "https://dharmaseed.org/talks/100799/",
+   "teacher": "Caroline Jones",
+   "teacher_slug": "caroline-jones",
+   "title": "Guided body scan meditation",
+   "title_raw": "Caroline Jones: Guided body scan meditation"
+  },
+  {
    "audio_bytes": 13217107,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100830/20261205-Kim_Allen-Uncontrived-4_into_the_dark_into_the_light_guided_meditation_2_listening_and_caring-100830.mp3?rss=",
@@ -1091,6 +1349,37 @@
    "teacher_slug": "kim-allen",
    "title": "Into the Dark, Into the Light: Guided Meditation 2 – Listening and Caring",
    "title_raw": "Kim Allen: 4. Into the Dark, Into the Light: Guided Meditation 2 – Listening and Caring"
+  },
+  {
+   "audio_bytes": 25553202,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100980/20261205-Jeanne_Corrigal-SIMC-guided_meditation_kindness_and_ease_in_the_midst_of_things-100980.mp3?rss=",
+   "date": "2026-12-05",
+   "description": "(Saskatoon Insight Meditation Community) Kindness as a support for making peace with the body, mind, and heart just as they are. This guided meditation offers phrases of loving-kindness, gentle touch, and mindfulness of breathing to cultivate an embodied sense of kindness, softness, and ease. The session concludes with instructions for eating meditation and recognizing the quiet joys available in everyday experience.",
+   "duration": 2126,
+   "feed_name": "Dharma Seed",
+   "feed_slug": "dharma-seed",
+   "feed_website": "https://www.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": true,
+   "id": "614ce3091dc67543",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "breath",
+    "loving-kindness"
+   ],
+   "slug": "jeanne-corrigal-guided-meditation-kindness-and-ease-in-the-midst-of-th-614ce3",
+   "source_url": "https://dharmaseed.org/talks/100980/",
+   "teacher": "Jeanne Corrigal",
+   "teacher_slug": "jeanne-corrigal",
+   "title": "Guided Meditation - Kindness and Ease in the Midst of Things",
+   "title_raw": "Jeanne Corrigal: Guided Meditation - Kindness and Ease in the Midst of Things"
   },
   {
    "audio_bytes": 1759,
@@ -1485,6 +1774,34 @@
    "title_raw": "Guided Meditaiton: What Is It?"
   },
   {
+   "audio_bytes": 36304155,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101067/20261124-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_6-101067.mp3?rss=",
+   "date": "2026-11-24",
+   "description": "",
+   "duration": 3625,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "52cb64c49534a1fa",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-52cb64",
+   "source_url": "https://dharmaseed.org/talks/101067/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 6",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 6"
+  },
+  {
    "audio_bytes": 1810,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26733/20261123-gil_fronsdal-imc-guided_meditation_where_that_reveals.mp3",
@@ -1749,6 +2066,34 @@
    "title_raw": "2026 July|  9 day Meditation Retreat for BIF EF Group (3/20)| Ajahn Brahm"
   },
   {
+   "audio_bytes": 36534000,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101066/20261117-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_5-101066.mp3?rss=",
+   "date": "2026-11-17",
+   "description": "",
+   "duration": 3648,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "e0eec8a9fe63c51f",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-e0eec8",
+   "source_url": "https://dharmaseed.org/talks/101066/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 5",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 5"
+  },
+  {
    "audio_bytes": 69680478,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100648/20261116-Mark_Coleman-SR-monday_night_meditation-100648.mp3?rss=",
@@ -1975,6 +2320,64 @@
    "teacher_slug": "devon-hase",
    "title": "Summary, Meditation, and Q&R on Cetana and Cittanupassana",
    "title_raw": "Devon Hase: Summary, Meditation, and Q&R on Cetana and Cittanupassana"
+  },
+  {
+   "audio_bytes": 15864041,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101068/20261110-Mark_Nunberg-CGMC-mindfulness_of_breathing_week_15_relinquishment_of_grasping_part_2_meditation-101068.mp3?rss=",
+   "date": "2026-11-10",
+   "description": "",
+   "duration": 1980,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "b8c39f6038f7118f",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "breath"
+   ],
+   "slug": "mark-nunberg-mindfulness-of-breathing-week-15-relinquishment-of-graspi-b8c39f",
+   "source_url": "https://dharmaseed.org/talks/101068/",
+   "teacher": "Mark Nunberg",
+   "teacher_slug": "mark-nunberg",
+   "title": "Mindfulness of Breathing - Week 15 - Relinquishment of Grasping, part 2 - Meditation",
+   "title_raw": "Mark Nunberg: Mindfulness of Breathing - Week 15 - Relinquishment of Grasping, part 2 - Meditation"
+  },
+  {
+   "audio_bytes": 35682865,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101065/20261110-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_4-101065.mp3?rss=",
+   "date": "2026-11-10",
+   "description": "",
+   "duration": 3563,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "846256ee4381d14a",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-846256",
+   "source_url": "https://dharmaseed.org/talks/101065/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 4",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 4"
   },
   {
    "audio_bytes": 1907,
@@ -2235,6 +2638,36 @@
    "title_raw": "Guided Meditation: Insubstantiality of Thoughts"
   },
   {
+   "audio_bytes": 25787165,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100975/20261105-Yahel_Avigur-GAIA-week_9_part_1_instructions_and_guided_meditation_metta_for_our_experiences-100975.mp3?rss=",
+   "date": "2026-11-05",
+   "description": "",
+   "duration": 2575,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "340c35a87c6c4b40",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "yahel-avigur-week-9-part-1-instructions-and-guided-meditation-metta-fo-340c35",
+   "source_url": "https://dharmaseed.org/talks/100975/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 9, Part 1 - Instructions and Guided Meditation: Metta for Our Experiences",
+   "title_raw": "Yahel Avigur: Week 9, Part 1 - Instructions and Guided Meditation: Metta for Our Experiences"
+  },
+  {
    "audio_bytes": 1855,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26568/20261104-gil_fronsdal-imc-guided_meditation_simple_recognition.mp3",
@@ -2319,6 +2752,34 @@
    "teacher_slug": "mark-nunberg",
    "title": "Mindfulness of Breathing, Wk 13: The Trustworthy Pleasure of Dispassion, Part 2 - Meditation",
    "title_raw": "Mark Nunberg: Mindfulness of Breathing, Wk 13: The Trustworthy Pleasure of Dispassion, Part 2 - Meditation"
+  },
+  {
+   "audio_bytes": 35502178,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101064/20261103-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_3-101064.mp3?rss=",
+   "date": "2026-11-03",
+   "description": "",
+   "duration": 3545,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "0b13b22909630406",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-0b13b2",
+   "source_url": "https://dharmaseed.org/talks/101064/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 3",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 3"
   },
   {
    "audio_bytes": 1761,
@@ -2493,6 +2954,34 @@
    "title_raw": "Guided Meditation: Stepping Stones of Breath"
   },
   {
+   "audio_bytes": 41221598,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100972/20261029-Yahel_Avigur-GAIA-week_8_pt_2_talk_and_guided_meditation_the_sevenfold_reasoning_part_1-100972.mp3?rss=",
+   "date": "2026-10-29",
+   "description": "",
+   "duration": 3431,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "61bebc285675df0d",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "yahel-avigur-week-8-pt-2-talk-and-guided-meditation-the-sevenfold-reas-61bebc",
+   "source_url": "https://dharmaseed.org/talks/100972/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 8, Pt 2 - Talk and Guided Meditation: The Sevenfold Reasoning, Part 1",
+   "title_raw": "Yahel Avigur: Week 8, Pt 2 - Talk and Guided Meditation: The Sevenfold Reasoning, Part 1"
+  },
+  {
    "audio_bytes": 1609,
    "audio_type": "audio/mp3",
    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26527/20261028-matthew_brensilver-imc-lightly_guided_meditation.mp3",
@@ -2581,6 +3070,64 @@
    "teacher_slug": "donald-rothberg",
    "title": "Guided Meditation on Equanimity and Compassion",
    "title_raw": "Donald Rothberg: Guided Meditation on Equanimity and Compassion"
+  },
+  {
+   "audio_bytes": 30109156,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100994/20261027-Mark_Nunberg-CGMC-mindfulness_of_breathing_week_12_keeping_impermanence_in_mind_part_2_meditation-100994.mp3?rss=",
+   "date": "2026-10-27",
+   "description": "",
+   "duration": 1879,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "d735691820ab85fe",
+   "length_bucket": "30-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "breath"
+   ],
+   "slug": "mark-nunberg-mindfulness-of-breathing-week-12-keeping-impermanence-in-d73569",
+   "source_url": "https://dharmaseed.org/talks/100994/",
+   "teacher": "Mark Nunberg",
+   "teacher_slug": "mark-nunberg",
+   "title": "Mindfulness of Breathing, Week 12 - Keeping Impermanence in Mind, Part 2 - Meditation",
+   "title_raw": "Mark Nunberg: Mindfulness of Breathing, Week 12 - Keeping Impermanence in Mind, Part 2 - Meditation"
+  },
+  {
+   "audio_bytes": 23829978,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101063/20261027-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_2-101063.mp3?rss=",
+   "date": "2026-10-27",
+   "description": "",
+   "duration": 2379,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "414c1d099193bc91",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-414c1d",
+   "source_url": "https://dharmaseed.org/talks/101063/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 2",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 2"
   },
   {
    "audio_bytes": 1807,
@@ -2874,6 +3421,64 @@
    "teacher_slug": "marcia-rose",
    "title": "Guided Concentration Meditation",
    "title_raw": "Marcia Rose: Guided Concentration Meditation"
+  },
+  {
+   "audio_bytes": 24298260,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100968/20261022-Yahel_Avigur-GAIA-week_7_pt_1_instructions_and_guided_meditation_metta_for_our_experiences-100968.mp3?rss=",
+   "date": "2026-10-22",
+   "description": "",
+   "duration": 2426,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "1779b793ec0aa9e9",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "yahel-avigur-week-7-pt-1-instructions-and-guided-meditation-metta-for-1779b7",
+   "source_url": "https://dharmaseed.org/talks/100968/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 7, Pt 1 - Instructions and Guided Meditation: Metta for Our Experiences",
+   "title_raw": "Yahel Avigur: Week 7, Pt 1 - Instructions and Guided Meditation: Metta for Our Experiences"
+  },
+  {
+   "audio_bytes": 34255153,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/101062/20261020-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_1-101062.mp3?rss=",
+   "date": "2026-10-20",
+   "description": "",
+   "duration": 3421,
+   "feed_name": "Common Ground Meditation Center",
+   "feed_slug": "common-ground-meditation-center",
+   "feed_website": "https://cgmc.dharmaseed.org/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "aaff22237de857bf",
+   "length_bucket": "60-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "gabe-keller-flores-shelly-graf-introduction-to-mindfulness-meditation-aaff22",
+   "source_url": "https://dharmaseed.org/talks/101062/",
+   "teacher": "",
+   "teacher_slug": "",
+   "title": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 1",
+   "title_raw": "Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 1"
   },
   {
    "audio_bytes": 29853546,
@@ -3200,6 +3805,34 @@
    "teacher_slug": "caroline-jones",
    "title": "Guided metta/loving-kindness meditation",
    "title_raw": "Caroline Jones: Guided metta/loving-kindness meditation"
+  },
+  {
+   "audio_bytes": 38098368,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100966/20261015-Yahel_Avigur-GAIA-week_6_pt_2_talk_and_guided_meditation_parts_and_wholes_and_the_neither_one_nor_many_analysis-100966.mp3?rss=",
+   "date": "2026-10-15",
+   "description": "",
+   "duration": 2718,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "440cd0a73075fc68",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "yahel-avigur-week-6-pt-2-talk-and-guided-meditation-parts-and-wholes-a-440cd0",
+   "source_url": "https://dharmaseed.org/talks/100966/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 6, Pt 2 - Talk and Guided Meditation: Parts and Wholes, and the \"Neither One nor Many\" Analysis",
+   "title_raw": "Yahel Avigur: Week 6, Pt 2 - Talk and Guided Meditation: Parts and Wholes, and the \"Neither One nor Many\" Analysis"
   },
   {
    "audio_bytes": 48515816,
@@ -3724,6 +4357,36 @@
    "title_raw": "Devon Hase: Third Tetrad: Guided Meditation on Experiencing, Gladdening, Gathering, and Liberating the Mind (Retreat at Spirit Rock)"
   },
   {
+   "audio_bytes": 30272449,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100962/20261008-Yahel_Avigur-GAIA-week_5_pt_1_instructions_and_guided_meditation_metta_for_people_you_find_challenging-100962.mp3?rss=",
+   "date": "2026-10-08",
+   "description": "",
+   "duration": 3023,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "1e5d64004eb4ff0a",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "yahel-avigur-week-5-pt-1-instructions-and-guided-meditation-metta-for-1e5d64",
+   "source_url": "https://dharmaseed.org/talks/100962/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 5, Pt 1 - Instructions and Guided Meditation: Metta for People You Find Challenging",
+   "title_raw": "Yahel Avigur: Week 5, Pt 1 - Instructions and Guided Meditation: Metta for People You Find Challenging"
+  },
+  {
    "audio_bytes": 21114032,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100125/20261006-Mark_Nunberg-CGMC-mindfulness_of_breathing_week_9_liberating_the_mind_part_2_meditation-100125.mp3?rss=",
@@ -4068,6 +4731,34 @@
    "title_raw": "James Baraz: Big Mind Meditation"
   },
   {
+   "audio_bytes": 35263278,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100956/20260924-Yahel_Avigur-GAIA-talk_and_guided_meditation_the_unfolding_levels_of_non_duality_and_the_perspective_of_empty_because_dependent_on_duality-100956.mp3?rss=",
+   "date": "2026-09-24",
+   "description": "",
+   "duration": 2935,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "adef881ea09cfdaa",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "yahel-avigur-talk-and-guided-meditation-the-unfolding-levels-of-non-du-adef88",
+   "source_url": "https://dharmaseed.org/talks/100956/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Talk and Guided Meditation: The Unfolding Levels of Non-Duality, and the Perspective of \"Empty, Because Dependent on Duality\"",
+   "title_raw": "Yahel Avigur: Talk and Guided Meditation: The Unfolding Levels of Non-Duality, and the Perspective of \"Empty, Because Dependent on Duality\""
+  },
+  {
    "audio_bytes": 24585304,
    "audio_type": "audio/mpeg",
    "audio_url": "https://dharmaseed.org//talks/100122/20260924-Bernat_Font-GAIA-guided_meditation_on_equanimity-100122.mp3?rss=",
@@ -4325,6 +5016,36 @@
    "teacher_slug": "maura-sills",
    "title": "Guided Meditation",
    "title_raw": "Maura Sills: Guided Meditation"
+  },
+  {
+   "audio_bytes": 33758389,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100952/20260917-Yahel_Avigur-GAIA-week_2_pt_1_instructions_and_guided_meditation_metta_for_the_easiest_person_practicing_with_body_speech_and_imagination-100952.mp3?rss=",
+   "date": "2026-09-17",
+   "description": "",
+   "duration": 2809,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "0e64d9ab121e01aa",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [
+    "loving-kindness"
+   ],
+   "slug": "yahel-avigur-week-2-pt-1-instructions-and-guided-meditation-metta-for-0e64d9",
+   "source_url": "https://dharmaseed.org/talks/100952/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Week 2, Pt 1 - Instructions and Guided Meditation: Metta for the Easiest Person, Practicing with Body, Speech and Imagination",
+   "title_raw": "Yahel Avigur: Week 2, Pt 1 - Instructions and Guided Meditation: Metta for the Easiest Person, Practicing with Body, Speech and Imagination"
   },
   {
    "audio_bytes": 31077279,
@@ -4642,6 +5363,34 @@
    "teacher_slug": "oren-jay-sofer",
    "title": "Touching Compassion Guided Meditation (Retreat at Spirit Rock)",
    "title_raw": "Oren Jay Sofer: Touching Compassion Guided Meditation (Retreat at Spirit Rock)"
+  },
+  {
+   "audio_bytes": 55530683,
+   "audio_type": "audio/mpeg",
+   "audio_url": "https://dharmaseed.org//talks/100950/20260910-Yahel_Avigur-GAIA-wk_1_pt_2_talk_and_guided_meditation_the_direction_of_emptiness_and_the_practice_of_non_preference-100950.mp3?rss=",
+   "date": "2026-09-10",
+   "description": "",
+   "duration": 2773,
+   "feed_name": "Gaia House",
+   "feed_slug": "gaia-house",
+   "feed_website": "https://gaiahouse.co.uk/",
+   "first_seen": "2026-12-20",
+   "from_aggregator": false,
+   "id": "68d04b6643a23346",
+   "length_bucket": "45-minutes",
+   "licence": {
+    "full_name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+    "id": "cc-by-nc-nd-4.0",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   "practices": [],
+   "slug": "yahel-avigur-wk-1-pt-2-talk-and-guided-meditation-the-direction-of-emp-68d04b",
+   "source_url": "https://dharmaseed.org/talks/100950/",
+   "teacher": "Yahel Avigur",
+   "teacher_slug": "yahel-avigur",
+   "title": "Wk 1, Pt 2 - Talk and Guided Meditation: The Direction of Emptiness and the Practice of Non-Preference",
+   "title_raw": "Yahel Avigur: Wk 1, Pt 2 - Talk and Guided Meditation: The Direction of Emptiness and the Practice of Non-Preference"
   },
   {
    "audio_bytes": 27813064,
@@ -39869,6 +40618,6 @@
    "title_raw": "Ajahn Sucitto: Standing Meditation"
   }
  ],
- "updated": "2026-12-13T03:17:10Z",
+ "updated": "2026-12-20T03:13:20Z",
  "version": 1
 }

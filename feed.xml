@@ -9,7 +9,7 @@
     <atom:link href="https://alastairrushworth.com/meditation/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Guided meditations only — the practices, not the talks — curated weekly from 42 insight-meditation and dharma podcasts.</description>
     <language>en-GB</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:17:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:13:20 +0000</lastBuildDate>
     <generator>https://github.com/alastairrushworth/meditation</generator>
     <copyright>Each recording remains the copyright of its teacher and centre, and is listed here under the Creative Commons licence its publisher applies. Audio is served by the original publisher.</copyright>
     <image>
@@ -23,6 +23,78 @@
     <itunes:image href="https://alastairrushworth.com/meditation/icon-512.png"/>
     <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Guided Meditation: The Mind&#39;s Mind</title>
+      <link>https://www.audiodharma.org/talks/26904</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#93f701487d2cc70b</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Gil Fronsdal on 2026.12.18 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26904/20261218-gil_fronsdal-imc-guided_meditation_the_mind_s_mind.mp3" type="audio/mp3" length="1765"/>
+      <itunes:author>Gil Fronsdal</itunes:author>
+      <itunes:duration>29 min</itunes:duration>
+      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation: Valuing the Mind</title>
+      <link>https://www.audiodharma.org/talks/26899</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#72f8ad0e7da09766</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Gil Fronsdal on 2026.12.17 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26899/20261217-gil_fronsdal-imc-guided_meditation_valuing_the_mind.mp3" type="audio/mp3" length="1839"/>
+      <itunes:author>Gil Fronsdal</itunes:author>
+      <itunes:duration>31 min</itunes:duration>
+      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation: Restricting and Enriching Information</title>
+      <link>https://www.audiodharma.org/talks/26897</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#26eab1a9e31fd720</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Matthew Brensilver on 2026.12.16 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26897/20261216-matthew_brensilver-imc-guided_meditation_restricting_and_enriching_information.mp3" type="audio/mp3" length="1714"/>
+      <itunes:author>Matthew Brensilver</itunes:author>
+      <itunes:duration>29 min</itunes:duration>
+      <copyright>Matthew Brensilver · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation: Resting in Wide Awareness</title>
+      <link>https://www.audiodharma.org/talks/26891</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#9c457776a5521df5</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Gil Fronsdal on 2026.12.16 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26891/20261216-gil_fronsdal-imc-guided_meditation_resting_in_wide_awareness.mp3" type="audio/mp3" length="1910"/>
+      <itunes:author>Gil Fronsdal</itunes:author>
+      <itunes:duration>32 min</itunes:duration>
+      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation: Resting the Mind</title>
+      <link>https://www.audiodharma.org/talks/26882</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#45f06da7899404c7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Gil Fronsdal on 2026.12.15 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26882/20261215-gil_fronsdal-imc-guided_meditation_resting_the_mind.mp3" type="audio/mp3" length="1779"/>
+      <itunes:author>Gil Fronsdal</itunes:author>
+      <itunes:duration>30 min</itunes:duration>
+      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation: Calm Mind</title>
+      <link>https://www.audiodharma.org/talks/26872</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#809240cd30027a13</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This talk was given by Gil Fronsdal on 2026.12.14 at the Insight Meditation Center in Redwood City, CA.</description>
+      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26872/20261214-gil_fronsdal-imc-guided_meditation_calm_mind.mp3" type="audio/mp3" length="1803"/>
+      <itunes:author>Gil Fronsdal</itunes:author>
+      <itunes:duration>30 min</itunes:duration>
+      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Guided Meditation: Gateless Gate to Now</title>
       <link>https://www.audiodharma.org/talks/26851</link>
@@ -180,6 +252,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Guided Meditation: Breath, Sound and the Urgency of Feeling (Retreat at Spirit Rock)</title>
+      <link>https://dharmaseed.org/talks/100921/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#e4382b4e0ffa85b3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A 50-minute guided breath practice led by Matthew Brensilver, from Spirit Rock Meditation Center.</description>
+      <enclosure url="https://dharmaseed.org//talks/100921/20261208-Matthew_Brensilver-SR-guided_meditation_breath_sound_and_the_urgency_of_feeling_retreat_at_spirit_rock-100921.mp3?rss=" type="audio/mpeg" length="72078725"/>
+      <itunes:author>Matthew Brensilver</itunes:author>
+      <itunes:duration>50 min</itunes:duration>
+      <copyright>Matthew Brensilver · Spirit Rock Meditation Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026 July | 9 day Meditation Retreat for BIF EF Group (11/20)</title>
       <link>https://deeperdhamma.podbean.com/e/2026-july-9-day-meditation-retreat-for-bif-ef-group-1120-ajahn-brahm/</link>
       <guid isPermaLink="false">https://alastairrushworth.com/meditation/#d3a1926fa42a4135</guid>
@@ -252,6 +336,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Guided Meditation: Orienting towards Metta w/ Q &amp; A (Retreat at Spirit Rock)</title>
+      <link>https://dharmaseed.org/talks/100917/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#1d70c5db9211554d</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A 44-minute guided loving-kindness practice led by Matthew Brensilver, from Spirit Rock Meditation Center.</description>
+      <enclosure url="https://dharmaseed.org//talks/100917/20261207-Matthew_Brensilver-SR-guided_meditation_orienting_towards_metta_w_q_a_retreat_at_spirit_rock-100917.mp3?rss=" type="audio/mpeg" length="21100919"/>
+      <itunes:author>Matthew Brensilver</itunes:author>
+      <itunes:duration>44 min</itunes:duration>
+      <copyright>Matthew Brensilver · Spirit Rock Meditation Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Into the Dark, Into the Light: Guided Meditation 1 – Interiority</title>
       <link>https://dharmaseed.org/talks/100828/</link>
       <guid isPermaLink="false">https://alastairrushworth.com/meditation/#fcf9172f314a2e5c</guid>
@@ -264,6 +360,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Guided body scan meditation</title>
+      <link>https://dharmaseed.org/talks/100799/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#efb285b026e41c76</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A 22-minute guided body scan practice led by Caroline Jones, from Insight Meditation Society - Forest Refuge.</description>
+      <enclosure url="https://dharmaseed.org//talks/100799/20261205-Caroline_Jones-IMSFR-guided_body_scan_meditation-100799.mp3?rss=" type="audio/mpeg" length="10579882"/>
+      <itunes:author>Caroline Jones</itunes:author>
+      <itunes:duration>22 min</itunes:duration>
+      <copyright>Caroline Jones · Insight Meditation Society - Forest Refuge (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Into the Dark, Into the Light: Guided Meditation 2 – Listening and Caring</title>
       <link>https://dharmaseed.org/talks/100830/</link>
       <guid isPermaLink="false">https://alastairrushworth.com/meditation/#89d3699f6e17114c</guid>
@@ -273,6 +381,18 @@
       <itunes:author>Kim Allen</itunes:author>
       <itunes:duration>27 min</itunes:duration>
       <copyright>Kim Allen · Uncontrived (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guided Meditation - Kindness and Ease in the Midst of Things</title>
+      <link>https://dharmaseed.org/talks/100980/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#614ce3091dc67543</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>(Saskatoon Insight Meditation Community) Kindness as a support for making peace with the body, mind, and heart just as they are. This guided meditation offers phrases of loving-kindness, gentle touch, and mindfulness of breathing to cultivate an embodied sense of kindness, softness, and ease.</description>
+      <enclosure url="https://dharmaseed.org//talks/100980/20261205-Jeanne_Corrigal-SIMC-guided_meditation_kindness_and_ease_in_the_midst_of_things-100980.mp3?rss=" type="audio/mpeg" length="25553202"/>
+      <itunes:author>Jeanne Corrigal</itunes:author>
+      <itunes:duration>35 min</itunes:duration>
+      <copyright>Jeanne Corrigal · Dharma Seed (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -443,6 +563,17 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 6</title>
+      <link>https://dharmaseed.org/talks/101067/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#52cb64c49534a1fa</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A guided meditation from Common Ground Meditation Center.</description>
+      <enclosure url="https://dharmaseed.org//talks/101067/20261124-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_6-101067.mp3?rss=" type="audio/mpeg" length="36304155"/>
+      <itunes:duration>1 hr</itunes:duration>
+      <copyright>Common Ground Meditation Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Guided Meditation: Asking Where to Reveal</title>
       <link>https://www.audiodharma.org/talks/26733</link>
       <guid isPermaLink="false">https://alastairrushworth.com/meditation/#adcc7c9327ecf354</guid>
@@ -551,6 +682,17 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Gabe Keller Flores, Shelly Graf: Introduction to Mindfulness Meditation - Week 5</title>
+      <link>https://dharmaseed.org/talks/101066/</link>
+      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#e0eec8a9fe63c51f</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A guided meditation from Common Ground Meditation Center.</description>
+      <enclosure url="https://dharmaseed.org//talks/101066/20261117-Shelly_Graf-CGMC-introduction_to_mindfulness_meditation_week_5-101066.mp3?rss=" type="audio/mpeg" length="36534000"/>
+      <itunes:duration>1 hr 1 min</itunes:duration>
+      <copyright>Common Ground Meditation Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Monday Night Meditation</title>
       <link>https://dharmaseed.org/talks/100648/</link>
       <guid isPermaLink="false">https://alastairrushworth.com/meditation/#ffb94ab8ed26694f</guid>
@@ -596,150 +738,6 @@
       <itunes:author>Daryl Lynn Ross</itunes:author>
       <itunes:duration>45 min</itunes:duration>
       <copyright>Daryl Lynn Ross · True North Insight (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: Calm and Gathering</title>
-      <link>https://www.audiodharma.org/talks/26610</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#2568403a54caa3e9</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Gil Fronsdal on 2026.11.12 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26610/20261112-gil_fronsdal-imc-guided_meditatio_calm.mp3" type="audio/mp3" length="1804"/>
-      <itunes:author>Gil Fronsdal</itunes:author>
-      <itunes:duration>30 min</itunes:duration>
-      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided meditation on metta</title>
-      <link>https://dharmaseed.org/talks/100880/?access_key=lxAmBPEiTv</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#000dd1ad3b7083a4</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A 33-minute guided loving-kindness practice led by Daryl Lynn Ross, from True North Insight.</description>
-      <enclosure url="https://dharmaseed.org//talks/100880/20261112-Daryl_Lynn_Ross-TNI-guided_meditation_on_metta-100880.mp3?access_key=lxAmBPEiTv&amp;rss=" type="audio/mpeg" length="78172241"/>
-      <itunes:author>Daryl Lynn Ross</itunes:author>
-      <itunes:duration>33 min</itunes:duration>
-      <copyright>Daryl Lynn Ross · True North Insight (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: Body Awake</title>
-      <link>https://www.audiodharma.org/talks/26605</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#d9911121b228d2c9</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Gil Fronsdal on 2026.11.11 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26605/20261111-gil_fronsdal-imc-guided_meditation_body_awake.mp3" type="audio/mp3" length="1871"/>
-      <itunes:author>Gil Fronsdal</itunes:author>
-      <itunes:duration>31 min</itunes:duration>
-      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Summary, Meditation, and Q&amp;R on Cetana and Cittanupassana</title>
-      <link>https://dharmaseed.org/talks/100438/</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#2bc36853b3847663</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A 55-minute guided practice led by Devon Hase, from Insight Meditation Society - Retreat Center.</description>
-      <enclosure url="https://dharmaseed.org//talks/100438/20261111-Devon_Hase-IMSRC-summary_meditation_and_q_r_on_cetana_and_cittanupassana-100438.mp3?rss=" type="audio/mpeg" length="26296898"/>
-      <itunes:author>Devon Hase</itunes:author>
-      <itunes:duration>55 min</itunes:duration>
-      <copyright>Devon Hase · Insight Meditation Society - Retreat Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: In the Nest of Vitality</title>
-      <link>https://www.audiodharma.org/talks/26602</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#66c1fc0082948910</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Gil Fronsdal on 2026.11.10 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26602/20261110-gil_fronsdal-imc-guided_meditation_in_the_nest_of_vitality.mp3" type="audio/mp3" length="1907"/>
-      <itunes:author>Gil Fronsdal</itunes:author>
-      <itunes:duration>32 min</itunes:duration>
-      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: Natural Growth</title>
-      <link>https://www.audiodharma.org/talks/26597</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#128cda1a37174306</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Gil Fronsdal on 2026.11.09 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26597/20261109-gil_fronsdal-imc-guided_meditation_natural_growth.mp3" type="audio/mp3" length="1773"/>
-      <itunes:author>Gil Fronsdal</itunes:author>
-      <itunes:duration>30 min</itunes:duration>
-      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation on Cultivating Equanimity as Both an Insight Practice and a Heart Practice</title>
-      <link>https://dharmaseed.org/talks/100378/</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#9497cb6f2e103404</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <description>(Marin Sangha) The session starts with chanting of the refuges in the Buddha, Dhamma, and Sangha. Then the guided meditation begins with a brief overview of equanimity practice , followed by cultivating equanimity in both the development of concentration and mindfulness. This is followed by a brief compassion practice and then developing equanimity as a heart practice.</description>
-      <enclosure url="https://dharmaseed.org//talks/100378/20261108-Donald_Rothberg--guided_meditation_on_cultivating_equanimity_as_both_an_insight_practice_and_a_heart_practice-100378.mp3?rss=" type="audio/mpeg" length="28273580"/>
-      <itunes:author>Donald Rothberg</itunes:author>
-      <itunes:duration>34 min</itunes:duration>
-      <copyright>Donald Rothberg · Dharma Seed (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Teachings and Meditation on Cetana (Intention)</title>
-      <link>https://dharmaseed.org/talks/100348/</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#5846eeed2df2a665</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A description of how intentions lead to actions (cetana leads to kamma) and the importance of being mindful of this building block of reality. Guided meditation and further teachings at the end.</description>
-      <enclosure url="https://dharmaseed.org//talks/100348/20261108-Devon_Hase-IMSRC-teachings_and_meditation_on_cetana_intention-100348.mp3?rss=" type="audio/mpeg" length="26001524"/>
-      <itunes:author>Devon Hase</itunes:author>
-      <itunes:duration>54 min</itunes:duration>
-      <copyright>Devon Hase · Insight Meditation Society - Retreat Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation</title>
-      <link>https://dharmaseed.org/talks/100446/</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#0cc0d702ba05d3e6</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A 21-minute guided practice led by Ajahn Sucitto, from Dharma Seed.</description>
-      <enclosure url="https://dharmaseed.org//talks/100446/20261108-Ajahn_Sucitto--guided_meditation-100446.mp3?rss=" type="audio/mpeg" length="14855324"/>
-      <itunes:author>Ajahn Sucitto</itunes:author>
-      <itunes:duration>21 min</itunes:duration>
-      <copyright>Ajahn Sucitto · Dharma Seed (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: Riding the Currents</title>
-      <link>https://www.audiodharma.org/talks/26582</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#8c68727f0752043f</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Gil Fronsdal on 2026.11.06 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26582/20261106-gil_fronsdal-imc-guided_meditation_riding_the_currents.mp3" type="audio/mp3" length="1751"/>
-      <itunes:author>Gil Fronsdal</itunes:author>
-      <itunes:duration>29 min</itunes:duration>
-      <copyright>Gil Fronsdal · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Meditation on Compassion</title>
-      <link>https://dharmaseed.org/talks/100320/</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#43b4beffbf7b4c0a</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The practice of compassion can lead us to happiness, peace and freedom from suffering and its cause.</description>
-      <enclosure url="https://dharmaseed.org//talks/100320/20261106-Bhante_Buddharakkhita-IMSRC-meditation_on_compassion-100320.mp3?rss=" type="audio/mpeg" length="28163977"/>
-      <itunes:author>Bhante Buddharakkhita</itunes:author>
-      <itunes:duration>59 min</itunes:duration>
-      <copyright>Bhante Buddharakkhita · Insight Meditation Society - Retreat Center (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Guided Meditation: Gravitational Pull of Presence</title>
-      <link>https://www.audiodharma.org/talks/26576</link>
-      <guid isPermaLink="false">https://alastairrushworth.com/meditation/#e921e4ae6cb6c9c9</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This talk was given by Matthew Brensilver on 2026.11.04 at the Insight Meditation Center in Redwood City, CA.</description>
-      <enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26576/20261104-matthew_brensilver-imc-guided_meditation_gravitational_pull_of_presence.mp3" type="audio/mp3" length="1584"/>
-      <itunes:author>Matthew Brensilver</itunes:author>
-      <itunes:duration>26 min</itunes:duration>
-      <copyright>Matthew Brensilver · AudioDharma (CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/)</copyright>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
